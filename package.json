@@ -1,0 +1,24 @@
+{
+  "name": "railsafe-ai-system",
+  "version": "1.0.0",
+  "description": "RailSafe AI – Smart Railway Management & Passenger Safety System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "railway",
+    "passenger-safety",
+    "express",
+    "react",
+    "socket.io",
+    "mongodb",
+    "ai"
+  ],
+  "author": "RailSafe AI Team",
+  "license": "MIT"
+}

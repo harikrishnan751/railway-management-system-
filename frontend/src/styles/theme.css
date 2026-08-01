@@ -1,0 +1,36 @@
+:root {
+  --primary-navy: #0B2545;
+  --primary-blue: #134074;
+  --secondary-blue: #8DA9C4;
+  --bg-light: #EEF4F8;
+  --bg-page: #F8FAFC;
+  --accent-gold: #D4AF37;
+  --emergency-red: #E63946;
+  --success-green: #2A9D8F;
+  --warning-amber: #F4A261;
+  --info-blue: #0284C7;
+  --text-main: #1E293B;
+  --text-muted: #64748B;
+  --text-white: #FFFFFF;
+  --card-shadow: 0 4px 20px -2px rgba(11, 37, 69, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --border-color: #E2E8F0;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+[data-theme='dark'] {
+  --primary-navy: #06152B;
+  --primary-blue: #0D2B52;
+  --secondary-blue: #476685;
+  --bg-light: #0B192C;
+  --bg-page: #030C19;
+  --text-main: #F1F5F9;
+  --text-muted: #94A3B8;
+  --card-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  --glass-bg: rgba(13, 43, 82, 0.85);
+  --border-color: #1E3A5F;
+}
